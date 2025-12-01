@@ -1,0 +1,24 @@
+/* 1. Base/Reset */
+@import 'base/reset.css';
+@import 'base/styleguide.css';
+
+
+/* 2. Layout */
+@import 'layout/grid.css';
+@import 'layout/header.css';
+@import 'layout/footer.css';
+
+/* 3. Components */
+@import 'componentes/buttons.css';
+@import 'componentes/cards.css';
+@import 'componentes/accordion.css';
+
+
+/* 4. Pages */
+@import 'pages/homepage/hero.css';
+@import 'pages/homepage/section2.css';
+@import 'pages/homepage/service-section.css';
+
+
+/* 5. Utilities */
+@import 'utilities/helpers.css';

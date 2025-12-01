@@ -1,0 +1,70 @@
+/**
+FONTE
+ **/
+@font-face{
+    font-family: 'Inter';
+    font-weight: normal;
+    src: url('fonts\Inter_28pt-Regular.woff');
+}
+
+@font-face{
+    font-family: 'Inter';
+    font-weight: bold;
+    src: url('fonts\Inter_28pt-Bold.woff');
+}
+
+@font-face{
+    font-family: 'Manrope';
+    font-weight: bold;
+    src: url('fonts\Manrope-Bold.woff');
+}
+
+@font-face{
+    font-family: 'Manrope';
+    font-weight: normal;
+    src: url('fonts\Manrope-Regular.woff');
+}
+
+@font-face{
+    font-family: 'Manrope';
+    font-weight: semibold;
+    src: url('fonts\Manrope-Semibold.woff');
+}
+
+
+
+:root{
+
+    --font-heading: 'Manrope', sans-serif;
+    --font-body: 'Inter', sans-serif;
+                                                            
+
+     /**
+ CORES
+ **/
+
+    --dark-color: #050D08;
+    --color-brand-main: #226B37;
+    --color-brand-light: #6C9A7B;
+
+    --text1: #6e6e6e;
+
+    --gradient-primary: linear-gradient(to right, var(--color-brand-main), var(--color-brand-light));
+}
+ /**
+ TIPOGRAFIA
+ **/
+
+ h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+}
+
+p, a, span{
+    font-family: var(--font-body);
+}
+
+
+
+
+
+ 

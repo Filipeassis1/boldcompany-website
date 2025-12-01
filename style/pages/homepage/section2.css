@@ -1,0 +1,43 @@
+.dois{
+    padding: 4rem 0rem
+}
+
+.dois .container .texts{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+
+
+    h2{
+        width: 100%;
+        max-width: 61.75rem;
+        font-family: var(--font-heading);
+        font-size:3rem;
+        font-weight: normal;
+        text-align: center;
+        line-height: 120%;
+        color: var(--dark-color);
+
+    }
+
+    p{
+        width: 100%;
+        max-width: 43.5rem;
+        text-align: center;
+        font-family: var(--font-body);
+        font-size: 1.25rem;
+        font-weight: normal;
+        line-height: 150%;
+        color: var(--text1);
+    }
+}
+
+
+.dois .container .cards-section2{
+    display: flex;
+    margin-top: 3rem;
+    gap: 2rem;
+}

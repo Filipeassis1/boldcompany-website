@@ -1,0 +1,117 @@
+.btn-primary{
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 13.75rem;
+    background-color: var(--color-brand-main);
+    padding: 1rem 1.375rem;
+    color: white;
+    border-radius: 1rem;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+
+    font-family: var(--font-heading);
+    font-size: 1.125rem;
+    font-weight: medium;
+
+    &::after{
+        content: "";
+        position: absolute;
+        opacity: 0;
+        transition: all 0.3s ease;
+        background-image: url(../../assets/images/svgs/seta-branca-botao.svg);
+        background-size: contain;
+        background-repeat: no-repeat;
+        width: 1.5rem;
+        height: 1.5rem;
+        margin-left: 0.625rem;
+    }
+
+    &:hover{
+        
+
+        &::after{
+            opacity: 1;
+ 
+            animation: slideOutRight 0.5s ease forwards;
+        }
+
+    }
+}
+
+.btn-primary span {
+    transition: transform 0.5s ease-in-out;
+}
+
+.btn-primary:hover span {
+    transform: translateX(-10px);
+}
+
+
+.btn-secondary{
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 13.75rem;
+    background-color: transparent;
+    padding: 1rem 1.375rem;
+    color: var(--color-brand-main);
+    border-radius: 1rem;
+    border: 1px solid var(--color-brand-main);
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+
+    font-family: var(--font-heading);
+    font-size: 1.125rem;
+    font-weight: medium;
+
+    &::after{
+        content: "";
+        position: absolute;
+        opacity: 0;
+        transition: all 0.3s ease;
+        background-image: url(../../assets/images/svgs/seta-verde-botao.svg);
+        background-size: contain;
+        background-repeat: no-repeat;
+        width: 1.5rem;
+        height: 1.5rem;
+        margin-left: 0.625rem;
+    }
+
+    &:hover{
+        
+
+        &::after{
+            opacity: 1;
+ 
+            animation: slideOutRight 0.5s ease forwards;
+        }
+
+    }
+
+}
+
+
+.btn-secondary span {
+    transition: transform 0.5s ease-in-out;
+}
+
+.btn-secondary:hover span {
+    transform: translateX(-10px);
+}
+
+@keyframes slideOutRight {
+    100% {
+        right: 20px;
+        opacity: 1;
+    }
+    0% {
+        right: 0%;
+        opacity: 0;
+    }
+}

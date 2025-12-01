@@ -1,0 +1,114 @@
+.services .accordion{
+    width: 100%;
+}
+
+
+.accordion .accordion-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+
+    .accordion-toggle{
+        cursor: pointer;
+        display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+    }
+
+    .accordion-toggle .arrow {
+    width: 2rem;
+    height: 2rem;
+    transition: transform 0.3s ease;
+}
+
+    span{
+        font-size: 2rem;
+        font-weight: bold;
+        font-family: var(--font-heading);
+    }
+
+    button{
+        background: none;
+        border: none;
+        
+    }
+
+
+
+
+  
+}
+
+.accordion-item {
+    border-bottom: 1px solid #acacac7e;
+    border-bottom-width: thin;
+    padding: 2rem 2rem;
+    transition: background-color 0.3s ease;
+}
+
+/* .accordion-item.active{
+
+   
+} */
+
+
+.accordion .accordion-content{
+     padding: 0 1.125rem;
+     
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+}
+
+.accordion-item.active .accordion-content {
+    max-height: 50rem; 
+}
+
+.accordion-item.active .accordion-toggle .arrow {
+    transform: rotate(90deg);
+}
+
+.accordion .accordion-content .content-wrapper{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 2rem;
+   
+}
+
+.accordion .accordion-content .content-wrapper .text-content {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1rem;
+    width: 100%;
+    max-width: 21.75rem;
+
+    p{
+        font-family: var(--font-body);
+        font-size: 1.25rem;
+        font-weight: normal;
+        line-height: 150%;
+        color: var(--text1);
+        margin-bottom: 2rem;
+    }
+}
+
+.accordion .accordion-content .content-wrapper .img-content{
+    width: 100%;
+    max-width: 47.75rem;
+    height: 16.375rem;
+
+    img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 1rem;
+    }
+    
+}
